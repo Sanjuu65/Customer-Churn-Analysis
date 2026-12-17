@@ -1,1 +1,34 @@
 
+Dataset overview
+500
+Total customers
+21
+Total columns
+424
+Customers retained
+76
+Customers churned
+
+
+2. Important findings
+Metric Result
+Churn rate 15.2%
+Retention rate 84.8%
+Average tenure 36.2 months
+Average monthly charges 70.67
+Average total charges 2,578.52
+
+Important columns
+My dataset contains:
+CustomerID – Unique customer identification.
+Gender – Male/Female.
+SeniorCitizen – Senior citizen status.
+Partner – Relationship status.
+Dependents – Whether the customer has dependents.
+Tenure – Number of months with the company.
+InternetService – Type of internet service.
+Contract – Contract type.
+PaymentMethod – Payment method.
+MonthlyCharges – Monthly payment.
+TotalCharges – Total payment.
+Churn – Whether the customer left.
