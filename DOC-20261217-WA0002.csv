@@ -1,0 +1,501 @@
+customerID,gender,SeniorCitizen,Partner,Dependents,tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn
+CUST0001,Male,0,No,Yes,56,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,42.48,2540.49,Yes
+CUST0002,Female,1,Yes,No,49,Yes,No,No,No internet service,No internet service,Yes,No,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),44.73,2333.42,No
+CUST0003,Female,0,Yes,Yes,67,Yes,Yes,DSL,No,No,No internet service,No internet service,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),78.41,5269.57,No
+CUST0004,Male,0,Yes,Yes,70,Yes,No,Fiber optic,No internet service,Yes,Yes,No,No,Yes,One year,Yes,Electronic check,51.78,3696.94,No
+CUST0005,Male,0,No,No,51,Yes,No,DSL,Yes,Yes,No internet service,No,No,No internet service,Month-to-month,Yes,Credit card (automatic),103.03,5013.08,No
+CUST0006,Female,0,Yes,No,27,Yes,No,Fiber optic,Yes,Yes,Yes,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),31.14,833.78,Yes
+CUST0007,Male,0,No,No,43,Yes,No,No,No internet service,No,Yes,No internet service,No internet service,Yes,Two year,Yes,Bank transfer (automatic),77.76,3184.63,No
+CUST0008,Female,0,Yes,No,31,No,No phone service,Fiber optic,No internet service,No internet service,Yes,No internet service,Yes,No internet service,Month-to-month,Yes,Mailed check,36.0,1030.64,No
+CUST0009,Male,0,No,No,45,No,No phone service,Fiber optic,No internet service,Yes,No internet service,No,Yes,Yes,Month-to-month,No,Mailed check,72.82,3529.04,No
+CUST0010,Male,0,No,No,59,No,No phone service,Fiber optic,No internet service,No internet service,Yes,No,Yes,Yes,One year,No,Electronic check,75.25,4268.66,No
+CUST0011,Female,0,Yes,No,26,Yes,No,Fiber optic,No internet service,No internet service,No internet service,No,No,No internet service,Month-to-month,Yes,Credit card (automatic),84.23,2222.6,No
+CUST0012,Female,0,Yes,No,36,Yes,Yes,Fiber optic,No internet service,Yes,No internet service,Yes,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),62.74,2186.45,No
+CUST0013,Female,0,No,No,3,Yes,No,Fiber optic,No,Yes,No internet service,Yes,Yes,No,One year,Yes,Mailed check,70.95,208.44,No
+CUST0014,Female,0,Yes,No,53,Yes,No,No,Yes,No,Yes,Yes,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),38.1,1986.27,No
+CUST0015,Female,1,Yes,No,35,Yes,No,DSL,Yes,No internet service,Yes,No,No internet service,No internet service,Month-to-month,Yes,Electronic check,66.3,2259.26,Yes
+CUST0016,Female,0,No,Yes,33,Yes,No,DSL,Yes,No,No,Yes,Yes,Yes,Month-to-month,No,Electronic check,57.3,1932.47,Yes
+CUST0017,Female,0,Yes,No,38,No,No phone service,Fiber optic,Yes,No internet service,Yes,No,Yes,No internet service,Two year,Yes,Bank transfer (automatic),86.61,3533.9,No
+CUST0018,Male,0,Yes,No,15,Yes,Yes,No,No,No internet service,No internet service,No internet service,No,No internet service,Month-to-month,Yes,Mailed check,63.48,941.33,No
+CUST0019,Female,0,Yes,Yes,43,Yes,No,DSL,No internet service,No internet service,No,Yes,Yes,No internet service,One year,No,Credit card (automatic),97.93,4529.9,No
+CUST0020,Male,0,Yes,No,54,Yes,Yes,DSL,No internet service,No internet service,No,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),62.6,3471.16,No
+CUST0021,Female,0,No,No,25,Yes,No,DSL,No internet service,No internet service,Yes,No internet service,No internet service,No internet service,One year,No,Bank transfer (automatic),43.58,1108.18,No
+CUST0022,Male,0,No,No,9,Yes,No,No,Yes,No internet service,No internet service,No internet service,No,Yes,Month-to-month,No,Credit card (automatic),47.37,408.4,Yes
+CUST0023,Male,0,Yes,No,28,Yes,No,DSL,No internet service,No internet service,Yes,Yes,No,Yes,Month-to-month,No,Electronic check,24.53,638.81,Yes
+CUST0024,Female,0,Yes,No,14,Yes,No,Fiber optic,No,No internet service,No internet service,No,No,No internet service,Month-to-month,No,Bank transfer (automatic),73.99,1094.19,Yes
+CUST0025,Female,0,No,No,27,Yes,No,No,Yes,No internet service,Yes,No internet service,Yes,No internet service,One year,No,Bank transfer (automatic),103.09,2816.38,No
+CUST0026,Female,0,Yes,No,45,Yes,No,DSL,Yes,No internet service,No internet service,No internet service,Yes,Yes,Month-to-month,No,Electronic check,96.91,4301.23,No
+CUST0027,Male,0,Yes,No,8,Yes,No,Fiber optic,No,No,No internet service,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,63.78,535.71,Yes
+CUST0028,Female,0,Yes,No,54,Yes,No,Fiber optic,Yes,No internet service,Yes,No,Yes,No internet service,Month-to-month,Yes,Electronic check,39.61,2074.11,No
+CUST0029,Female,1,Yes,No,16,Yes,No,Fiber optic,No internet service,No internet service,Yes,No internet service,No internet service,Yes,Month-to-month,Yes,Electronic check,106.35,1778.82,Yes
+CUST0030,Male,1,No,No,65,Yes,Yes,Fiber optic,No internet service,No internet service,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),25.68,1623.25,No
+CUST0031,Male,0,Yes,No,53,Yes,No,Fiber optic,No internet service,No,Yes,No internet service,Yes,No internet service,Month-to-month,Yes,Electronic check,59.92,3389.62,No
+CUST0032,Male,0,Yes,No,19,Yes,Yes,DSL,Yes,No internet service,Yes,Yes,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),105.66,1933.01,No
+CUST0033,Male,0,No,No,41,Yes,No,Fiber optic,No internet service,No internet service,No internet service,No,No,No internet service,Month-to-month,Yes,Electronic check,59.32,2291.08,No
+CUST0034,Female,0,Yes,No,8,Yes,No,Fiber optic,No internet service,No internet service,No internet service,No internet service,Yes,No internet service,Month-to-month,Yes,Electronic check,31.79,262.38,No
+CUST0035,Female,0,No,No,7,Yes,No,DSL,Yes,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,46.59,308.54,Yes
+CUST0036,Male,0,Yes,No,69,Yes,Yes,Fiber optic,No internet service,No internet service,No internet service,No internet service,Yes,No internet service,Month-to-month,No,Electronic check,80.0,5916.88,No
+CUST0037,Female,0,Yes,No,58,Yes,Yes,No,No,No internet service,Yes,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),35.2,2092.41,No
+CUST0038,Female,0,Yes,No,11,Yes,No,DSL,No,No internet service,No internet service,Yes,No internet service,Yes,Two year,No,Electronic check,85.49,899.89,No
+CUST0039,Male,0,No,No,20,Yes,Yes,DSL,Yes,No internet service,Yes,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,63.82,1216.93,No
+CUST0040,Female,0,No,Yes,14,Yes,Yes,Fiber optic,No internet service,No internet service,No internet service,No,No,No internet service,Two year,No,Electronic check,53.44,798.9,No
+CUST0041,Male,0,Yes,Yes,28,Yes,No,DSL,Yes,No internet service,No internet service,Yes,No,No internet service,Month-to-month,No,Mailed check,44.09,1255.82,No
+CUST0042,Female,0,Yes,No,21,Yes,No,DSL,Yes,Yes,Yes,No internet service,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),102.33,2284.31,No
+CUST0043,Female,1,Yes,No,23,Yes,Yes,Fiber optic,Yes,No internet service,Yes,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),59.67,1286.82,Yes
+CUST0044,Male,0,No,No,38,Yes,Yes,DSL,No internet service,Yes,No,No internet service,Yes,No internet service,Month-to-month,Yes,Mailed check,93.85,3809.03,No
+CUST0045,Male,1,Yes,Yes,13,No,No phone service,Fiber optic,Yes,No internet service,No internet service,Yes,Yes,No internet service,One year,Yes,Bank transfer (automatic),64.04,835.19,No
+CUST0046,Female,1,No,No,64,Yes,No,Fiber optic,No,No internet service,No internet service,Yes,No,No internet service,Two year,No,Mailed check,29.19,1918.5,No
+CUST0047,Male,1,No,Yes,53,Yes,No,Fiber optic,Yes,No,No internet service,No internet service,No internet service,No,One year,Yes,Credit card (automatic),64.05,3325.6,No
+CUST0048,Female,0,No,No,55,Yes,No,DSL,No internet service,Yes,No internet service,Yes,Yes,No internet service,One year,Yes,Bank transfer (automatic),70.77,3617.79,Yes
+CUST0049,Female,0,Yes,No,12,Yes,Yes,No,No internet service,Yes,No internet service,Yes,Yes,No internet service,Month-to-month,Yes,Electronic check,65.78,847.2,No
+CUST0050,Female,0,Yes,Yes,51,Yes,Yes,DSL,No internet service,No internet service,No,No internet service,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),101.62,5592.75,No
+CUST0051,Female,0,Yes,No,61,Yes,Yes,Fiber optic,Yes,No internet service,No internet service,Yes,Yes,No internet service,One year,Yes,Credit card (automatic),111.09,6629.63,No
+CUST0052,Male,0,No,Yes,12,Yes,No,Fiber optic,Yes,Yes,No internet service,Yes,No,No internet service,Month-to-month,Yes,Mailed check,98.68,1268.26,No
+CUST0053,Male,0,No,Yes,54,Yes,Yes,Fiber optic,No internet service,No internet service,Yes,Yes,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),78.28,4002.39,No
+CUST0054,Male,0,No,Yes,26,Yes,Yes,DSL,No,Yes,No internet service,No,No internet service,Yes,Two year,No,Credit card (automatic),74.14,1821.14,No
+CUST0055,Male,1,Yes,Yes,57,Yes,No,DSL,No internet service,No internet service,Yes,No internet service,Yes,No internet service,Two year,Yes,Electronic check,84.46,4485.4,No
+CUST0056,Male,0,Yes,No,34,Yes,No,Fiber optic,No internet service,Yes,Yes,No internet service,Yes,No internet service,One year,Yes,Credit card (automatic),48.78,1629.67,No
+CUST0057,Female,0,No,No,58,Yes,No,DSL,No,Yes,No internet service,Yes,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),101.18,5448.07,No
+CUST0058,Male,0,No,Yes,10,Yes,No,DSL,No internet service,Yes,No,Yes,No,Yes,Two year,Yes,Bank transfer (automatic),105.68,1038.99,No
+CUST0059,Female,0,No,No,28,Yes,No,Fiber optic,No internet service,No internet service,Yes,No internet service,Yes,No,Month-to-month,Yes,Mailed check,46.72,1232.47,No
+CUST0060,Female,0,No,No,19,Yes,No,No,Yes,No,Yes,No,Yes,No internet service,Month-to-month,No,Credit card (automatic),110.28,2172.6,No
+CUST0061,Female,0,Yes,No,18,Yes,Yes,DSL,No,No internet service,No internet service,No,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),104.87,1988.34,No
+CUST0062,Female,0,Yes,No,22,Yes,No,No,Yes,No,No internet service,No internet service,No internet service,Yes,Two year,Yes,Bank transfer (automatic),62.45,1415.19,No
+CUST0063,Male,0,Yes,Yes,27,Yes,No,Fiber optic,No internet service,No,Yes,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,110.9,2850.81,No
+CUST0064,Female,0,No,No,9,Yes,No,No,Yes,Yes,Yes,No,No internet service,Yes,One year,No,Mailed check,32.04,300.67,No
+CUST0065,Male,0,No,No,51,Yes,No,Fiber optic,Yes,Yes,No,No internet service,No,No,Month-to-month,No,Credit card (automatic),22.8,1116.2,No
+CUST0066,Male,0,Yes,No,40,Yes,No,Fiber optic,No internet service,No internet service,No internet service,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),54.79,2282.59,No
+CUST0067,Female,0,No,No,60,Yes,Yes,Fiber optic,Yes,Yes,Yes,No internet service,Yes,Yes,Month-to-month,Yes,Electronic check,76.54,4641.92,No
+CUST0068,Male,0,No,No,51,Yes,Yes,Fiber optic,Yes,No internet service,No internet service,No internet service,No internet service,Yes,Two year,Yes,Credit card (automatic),55.14,2752.17,No
+CUST0069,Male,0,No,Yes,10,Yes,Yes,No,No internet service,No,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),114.21,1065.99,Yes
+CUST0070,Male,1,No,No,5,Yes,Yes,DSL,Yes,Yes,Yes,No internet service,Yes,No internet service,Month-to-month,No,Bank transfer (automatic),45.47,239.26,Yes
+CUST0071,Female,1,Yes,No,30,No,No phone service,DSL,No,Yes,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,48.12,1545.15,No
+CUST0072,Male,0,Yes,No,35,Yes,Yes,DSL,No,Yes,No internet service,No,No,No,Month-to-month,Yes,Bank transfer (automatic),83.48,2999.36,No
+CUST0073,Male,0,No,No,17,Yes,Yes,No,Yes,No internet service,No internet service,Yes,Yes,No,Two year,No,Electronic check,20.39,372.39,No
+CUST0074,Male,0,No,No,57,Yes,No,Fiber optic,Yes,No internet service,No,No internet service,No,No,Month-to-month,No,Electronic check,92.76,5654.57,No
+CUST0075,Female,1,Yes,No,42,Yes,No,Fiber optic,No internet service,No,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),57.75,2306.98,No
+CUST0076,Male,0,Yes,No,54,Yes,No,No,No internet service,No internet service,No internet service,Yes,No internet service,No,Month-to-month,No,Credit card (automatic),117.77,6594.85,No
+CUST0077,Male,0,No,No,7,Yes,Yes,No,Yes,No internet service,No internet service,No internet service,No,No internet service,Month-to-month,Yes,Mailed check,89.14,608.94,Yes
+CUST0078,Male,0,No,No,59,Yes,Yes,DSL,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),25.22,1485.01,No
+CUST0079,Female,0,Yes,No,15,No,No phone service,Fiber optic,No internet service,No internet service,No,No,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),29.26,414.81,No
+CUST0080,Female,0,No,No,32,Yes,Yes,No,No internet service,No internet service,No internet service,Yes,No internet service,Yes,One year,Yes,Electronic check,28.82,992.3,No
+CUST0081,Female,0,Yes,Yes,32,Yes,Yes,DSL,No internet service,No internet service,No internet service,No,No internet service,No internet service,Month-to-month,No,Electronic check,115.26,3821.77,No
+CUST0082,Male,0,Yes,No,59,No,No phone service,Fiber optic,No internet service,No internet service,Yes,Yes,No,Yes,Month-to-month,Yes,Bank transfer (automatic),88.41,5021.65,No
+CUST0083,Male,0,No,No,20,Yes,Yes,Fiber optic,No internet service,No,Yes,Yes,No internet service,Yes,One year,Yes,Bank transfer (automatic),62.76,1229.39,No
+CUST0084,Female,1,Yes,No,17,Yes,No,Fiber optic,No,No internet service,No,No,No internet service,No internet service,Month-to-month,Yes,Mailed check,40.05,672.41,No
+CUST0085,Female,0,No,No,24,Yes,Yes,Fiber optic,No internet service,Yes,No internet service,Yes,No internet service,No internet service,One year,Yes,Bank transfer (automatic),107.36,2678.69,No
+CUST0086,Female,0,Yes,No,26,Yes,Yes,DSL,Yes,No internet service,Yes,Yes,Yes,No internet service,One year,Yes,Bank transfer (automatic),40.16,1115.28,No
+CUST0087,Male,0,No,No,13,Yes,No,DSL,Yes,No internet service,No internet service,No internet service,No internet service,Yes,Month-to-month,No,Bank transfer (automatic),90.67,1145.03,No
+CUST0088,Male,0,Yes,No,12,Yes,No,DSL,No internet service,Yes,Yes,Yes,No internet service,No internet service,One year,Yes,Bank transfer (automatic),96.33,1150.87,No
+CUST0089,Female,0,No,No,16,Yes,No,DSL,Yes,No internet service,No,No internet service,Yes,No internet service,Month-to-month,Yes,Electronic check,49.47,803.32,Yes
+CUST0090,Female,1,Yes,No,34,Yes,Yes,Fiber optic,Yes,No internet service,No internet service,No internet service,No internet service,No,Month-to-month,No,Electronic check,70.49,2355.76,No
+CUST0091,Male,0,No,Yes,25,Yes,No,Fiber optic,Yes,Yes,Yes,No internet service,No,No internet service,Month-to-month,Yes,Electronic check,42.3,1058.21,Yes
+CUST0092,Female,1,Yes,No,28,Yes,Yes,DSL,Yes,No internet service,No internet service,No internet service,Yes,Yes,Two year,No,Credit card (automatic),57.89,1518.66,No
+CUST0093,Female,0,Yes,Yes,52,Yes,No,Fiber optic,No internet service,No internet service,Yes,No internet service,Yes,No internet service,One year,Yes,Credit card (automatic),116.51,5736.38,No
+CUST0094,Male,0,Yes,Yes,17,No,No phone service,Fiber optic,No internet service,No internet service,No internet service,Yes,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),89.31,1494.25,No
+CUST0095,Female,0,No,No,66,Yes,No,Fiber optic,No,Yes,Yes,No internet service,No internet service,No internet service,Two year,No,Electronic check,104.66,7366.15,No
+CUST0096,Male,0,Yes,No,54,Yes,No,No,Yes,No,No internet service,Yes,Yes,No internet service,Month-to-month,No,Bank transfer (automatic),74.06,3902.85,No
+CUST0097,Male,1,No,Yes,12,Yes,Yes,Fiber optic,No,No internet service,No internet service,No internet service,No internet service,No,Two year,No,Electronic check,43.9,505.71,No
+CUST0098,Female,0,No,No,22,Yes,No,No,No,Yes,Yes,No,No,No internet service,One year,Yes,Mailed check,91.29,2086.42,No
+CUST0099,Female,0,No,No,13,Yes,Yes,DSL,No internet service,Yes,Yes,Yes,No,No internet service,Two year,Yes,Electronic check,70.06,976.23,No
+CUST0100,Male,0,No,Yes,19,Yes,Yes,Fiber optic,No internet service,Yes,Yes,Yes,No internet service,Yes,Two year,No,Credit card (automatic),37.68,711.24,No
+CUST0101,Female,0,Yes,Yes,26,Yes,Yes,No,No,Yes,No internet service,No internet service,No internet service,Yes,Two year,Yes,Electronic check,61.24,1467.05,No
+CUST0102,Male,0,No,No,9,No,No phone service,No,No,No internet service,No internet service,Yes,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),83.48,773.94,No
+CUST0103,Female,0,No,No,1,Yes,No,Fiber optic,No internet service,No internet service,No,Yes,No internet service,No internet service,One year,Yes,Credit card (automatic),93.53,92.26,No
+CUST0104,Male,0,Yes,No,32,Yes,Yes,Fiber optic,No internet service,No internet service,No,Yes,No internet service,No internet service,Two year,No,Bank transfer (automatic),44.32,1457.64,No
+CUST0105,Female,0,Yes,Yes,51,Yes,No,Fiber optic,No,No internet service,No internet service,No,Yes,No internet service,One year,Yes,Electronic check,107.6,5292.43,No
+CUST0106,Female,0,No,No,22,No,No phone service,Fiber optic,No,No,No internet service,No internet service,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),57.96,1173.6,Yes
+CUST0107,Female,0,Yes,Yes,62,Yes,Yes,Fiber optic,Yes,Yes,No internet service,No internet service,Yes,No,Two year,Yes,Bank transfer (automatic),47.11,2848.15,No
+CUST0108,Female,0,No,No,26,Yes,No,No,No internet service,Yes,No,No,No internet service,No,Month-to-month,Yes,Mailed check,39.51,1060.92,No
+CUST0109,Male,0,Yes,No,65,Yes,No,Fiber optic,Yes,Yes,No internet service,Yes,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),100.42,6415.67,No
+CUST0110,Female,0,Yes,Yes,17,Yes,Yes,DSL,Yes,Yes,No internet service,Yes,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),55.42,899.81,Yes
+CUST0111,Male,1,No,Yes,39,Yes,Yes,Fiber optic,No internet service,Yes,No,No,No,No internet service,Month-to-month,Yes,Mailed check,68.34,2649.91,No
+CUST0112,Female,0,Yes,No,55,No,No phone service,DSL,No internet service,Yes,Yes,No internet service,Yes,No internet service,One year,No,Bank transfer (automatic),42.28,2419.29,No
+CUST0113,Female,0,No,No,4,No,No phone service,DSL,Yes,Yes,Yes,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,88.61,332.86,No
+CUST0114,Male,0,No,No,67,Yes,Yes,DSL,Yes,No internet service,No internet service,No,No internet service,No internet service,One year,Yes,Electronic check,98.1,6774.35,Yes
+CUST0115,Female,0,Yes,No,26,Yes,No,Fiber optic,Yes,No internet service,No,No internet service,Yes,No internet service,Two year,No,Credit card (automatic),53.94,1439.99,No
+CUST0116,Female,0,Yes,Yes,36,Yes,Yes,DSL,No internet service,No internet service,No internet service,No,Yes,Yes,Month-to-month,Yes,Electronic check,114.51,4037.1,No
+CUST0117,Male,0,No,Yes,45,No,No phone service,DSL,Yes,No internet service,No internet service,No internet service,Yes,No internet service,One year,No,Mailed check,23.06,1115.79,No
+CUST0118,Male,0,No,No,46,Yes,No,DSL,No internet service,No internet service,No internet service,No internet service,No,No internet service,Month-to-month,Yes,Mailed check,33.29,1628.05,No
+CUST0119,Male,0,Yes,Yes,1,Yes,No,No,No internet service,Yes,No internet service,No internet service,Yes,Yes,Two year,Yes,Electronic check,78.88,76.56,No
+CUST0120,Male,1,No,No,63,Yes,No,Fiber optic,No internet service,No internet service,Yes,No internet service,No,No internet service,Two year,Yes,Mailed check,90.14,5252.76,No
+CUST0121,Male,0,Yes,No,45,Yes,No,DSL,No internet service,Yes,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),45.07,1965.94,No
+CUST0122,Female,0,Yes,Yes,72,Yes,No,DSL,Yes,No,Yes,No,No,No internet service,One year,Yes,Electronic check,75.41,5173.01,No
+CUST0123,Female,0,No,No,34,No,No phone service,Fiber optic,Yes,No,No internet service,Yes,No,No internet service,Month-to-month,Yes,Electronic check,51.84,1775.89,Yes
+CUST0124,Male,0,Yes,Yes,44,No,No phone service,DSL,No internet service,No,No internet service,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),75.41,3540.35,No
+CUST0125,Female,0,No,No,32,No,No phone service,Fiber optic,Yes,Yes,No internet service,No internet service,No internet service,Yes,One year,Yes,Credit card (automatic),85.93,2912.69,No
+CUST0126,Female,0,No,No,64,Yes,No,Fiber optic,Yes,No internet service,No internet service,No internet service,No,No,Month-to-month,Yes,Mailed check,117.28,7272.73,No
+CUST0127,Male,1,No,No,60,Yes,Yes,No,Yes,No internet service,No,No internet service,No,No,One year,No,Electronic check,65.57,3889.25,No
+CUST0128,Female,0,No,No,66,Yes,No,DSL,Yes,No internet service,No internet service,No internet service,Yes,No internet service,Month-to-month,No,Electronic check,84.82,5183.0,No
+CUST0129,Female,0,Yes,No,36,Yes,Yes,Fiber optic,No,No internet service,No internet service,Yes,No internet service,No internet service,Month-to-month,No,Electronic check,77.8,2820.59,No
+CUST0130,Female,0,Yes,No,57,Yes,No,DSL,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Mailed check,51.76,2744.21,No
+CUST0131,Female,0,No,No,26,Yes,No,No,No internet service,Yes,Yes,No internet service,Yes,Yes,Month-to-month,Yes,Credit card (automatic),45.31,1260.73,No
+CUST0132,Female,1,No,No,33,Yes,No,No,No internet service,No internet service,Yes,No,Yes,No,One year,Yes,Bank transfer (automatic),118.79,4150.22,No
+CUST0133,Male,0,Yes,Yes,55,Yes,No,Fiber optic,No internet service,No internet service,No internet service,No,Yes,Yes,Month-to-month,Yes,Mailed check,40.69,2135.61,No
+CUST0134,Female,0,No,No,5,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,No internet service,No internet service,Two year,Yes,Credit card (automatic),99.03,510.94,No
+CUST0135,Female,0,Yes,No,51,Yes,Yes,DSL,No internet service,No,No internet service,No,No internet service,Yes,One year,No,Mailed check,34.66,1786.9,No
+CUST0136,Male,1,No,No,1,Yes,Yes,Fiber optic,No internet service,No internet service,No internet service,No internet service,No,No internet service,Month-to-month,No,Electronic check,100.44,105.28,Yes
+CUST0137,Female,0,Yes,No,42,Yes,No,Fiber optic,Yes,No internet service,No internet service,No internet service,No,No internet service,Month-to-month,No,Mailed check,38.57,1613.63,No
+CUST0138,Male,1,No,No,34,Yes,No,DSL,No internet service,No,Yes,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,116.72,3772.77,Yes
+CUST0139,Male,0,Yes,Yes,34,Yes,Yes,Fiber optic,Yes,No internet service,No internet service,Yes,No internet service,Yes,Two year,No,Credit card (automatic),88.6,3079.8,No
+CUST0140,Male,1,Yes,No,36,Yes,Yes,Fiber optic,Yes,No,Yes,No internet service,Yes,No,Month-to-month,Yes,Mailed check,29.01,974.23,Yes
+CUST0141,Female,0,No,No,35,Yes,Yes,Fiber optic,Yes,No,No,No internet service,Yes,No internet service,Month-to-month,No,Bank transfer (automatic),89.32,3168.51,No
+CUST0142,Male,0,Yes,No,29,Yes,Yes,Fiber optic,No,Yes,No internet service,No,No,No internet service,One year,Yes,Mailed check,80.36,2223.32,No
+CUST0143,Male,0,Yes,No,32,Yes,Yes,Fiber optic,No,No,Yes,No internet service,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),53.75,1770.89,Yes
+CUST0144,Male,0,No,No,41,Yes,No,Fiber optic,No internet service,No internet service,Yes,Yes,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),46.07,1988.01,No
+CUST0145,Female,0,Yes,No,55,Yes,No,DSL,No internet service,Yes,Yes,Yes,No internet service,No internet service,Month-to-month,No,Mailed check,91.88,4737.68,No
+CUST0146,Female,0,Yes,No,40,Yes,Yes,Fiber optic,Yes,No internet service,No internet service,Yes,No internet service,No,Month-to-month,No,Electronic check,94.14,3705.51,Yes
+CUST0147,Male,0,Yes,No,46,Yes,No,DSL,No internet service,Yes,No internet service,Yes,Yes,Yes,One year,No,Credit card (automatic),52.72,2515.73,No
+CUST0148,Male,0,No,No,61,Yes,No,Fiber optic,No,No internet service,Yes,No internet service,No,No,Two year,No,Bank transfer (automatic),107.62,6211.58,No
+CUST0149,Female,0,No,No,72,Yes,Yes,Fiber optic,No internet service,No internet service,Yes,No,Yes,No,Two year,No,Electronic check,46.88,3411.29,No
+CUST0150,Male,0,No,No,7,Yes,Yes,Fiber optic,Yes,No internet service,No internet service,Yes,No internet service,Yes,Two year,No,Credit card (automatic),26.99,194.12,Yes
+CUST0151,Female,0,Yes,Yes,52,Yes,Yes,DSL,Yes,No internet service,Yes,No,No internet service,No internet service,Month-to-month,Yes,Electronic check,79.99,4062.84,No
+CUST0152,Male,1,Yes,No,16,Yes,Yes,DSL,No internet service,No internet service,No internet service,No,Yes,No,Month-to-month,No,Electronic check,30.71,517.46,No
+CUST0153,Female,0,Yes,Yes,14,Yes,No,Fiber optic,No internet service,No internet service,No internet service,Yes,Yes,No internet service,One year,Yes,Bank transfer (automatic),47.67,668.52,No
+CUST0154,Male,0,No,Yes,57,Yes,No,DSL,No internet service,No internet service,No internet service,Yes,No internet service,No internet service,Two year,Yes,Electronic check,70.72,4112.95,No
+CUST0155,Male,1,Yes,No,5,Yes,Yes,DSL,No internet service,No internet service,No internet service,No internet service,No internet service,Yes,One year,Yes,Mailed check,48.64,229.23,No
+CUST0156,Female,1,Yes,Yes,61,Yes,No,Fiber optic,No internet service,Yes,No internet service,Yes,No internet service,Yes,Month-to-month,Yes,Electronic check,41.5,2338.36,No
+CUST0157,Male,0,No,Yes,56,Yes,Yes,Fiber optic,No,Yes,No internet service,No internet service,Yes,No internet service,One year,No,Electronic check,90.32,4694.36,No
+CUST0158,Female,0,No,Yes,72,Yes,No,Fiber optic,Yes,No,Yes,Yes,No internet service,No internet service,One year,No,Electronic check,74.7,5725.99,No
+CUST0159,Female,0,No,No,48,Yes,No,Fiber optic,Yes,Yes,Yes,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,103.98,5296.61,No
+CUST0160,Female,1,Yes,No,63,Yes,Yes,Fiber optic,Yes,No,No internet service,No internet service,No internet service,Yes,One year,No,Credit card (automatic),78.12,5163.77,No
+CUST0161,Female,0,No,Yes,8,Yes,Yes,DSL,No,No,Yes,Yes,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),68.34,520.44,No
+CUST0162,Female,0,No,No,64,Yes,No,Fiber optic,No,No internet service,No internet service,Yes,No internet service,Yes,Month-to-month,Yes,Mailed check,46.13,2964.35,No
+CUST0163,Male,0,Yes,No,11,No,No phone service,No,No,Yes,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,99.21,1143.01,Yes
+CUST0164,Male,1,No,Yes,22,Yes,No,Fiber optic,No internet service,No internet service,No internet service,No,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),39.69,897.58,No
+CUST0165,Male,0,No,Yes,9,Yes,Yes,Fiber optic,No,No,Yes,No internet service,No,No internet service,Two year,Yes,Electronic check,44.22,373.5,No
+CUST0166,Female,0,Yes,No,29,Yes,Yes,Fiber optic,No internet service,No internet service,No,Yes,No,No internet service,Month-to-month,Yes,Electronic check,104.16,3211.81,Yes
+CUST0167,Male,0,No,No,54,Yes,Yes,Fiber optic,No internet service,Yes,No internet service,Yes,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),94.12,4806.55,No
+CUST0168,Male,0,No,No,19,Yes,No,Fiber optic,Yes,No,Yes,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,81.29,1463.4,Yes
+CUST0169,Male,0,No,No,60,Yes,No,Fiber optic,No,Yes,No internet service,No internet service,Yes,Yes,One year,No,Credit card (automatic),23.89,1525.37,No
+CUST0170,Male,1,No,Yes,44,No,No phone service,DSL,No internet service,No internet service,No internet service,Yes,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),32.73,1436.58,No
+CUST0171,Male,0,No,No,45,Yes,No,DSL,No internet service,No,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),70.0,3085.94,No
+CUST0172,Male,0,No,No,68,Yes,No,Fiber optic,Yes,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,94.63,6490.08,No
+CUST0173,Female,0,Yes,Yes,31,Yes,No,DSL,No,Yes,Yes,Yes,No internet service,No,Month-to-month,Yes,Electronic check,66.41,2217.28,No
+CUST0174,Female,0,No,No,25,Yes,No,Fiber optic,No internet service,No internet service,No,Yes,No,No internet service,Month-to-month,Yes,Electronic check,21.73,510.19,Yes
+CUST0175,Female,0,No,No,72,Yes,Yes,Fiber optic,No internet service,Yes,No internet service,Yes,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),38.43,2880.71,No
+CUST0176,Male,0,No,No,40,Yes,No,No,Yes,No internet service,Yes,No,No internet service,Yes,One year,No,Credit card (automatic),78.88,3071.56,No
+CUST0177,Female,0,Yes,No,44,Yes,Yes,DSL,No,No,No,No internet service,Yes,Yes,One year,Yes,Credit card (automatic),89.42,3693.41,No
+CUST0178,Male,1,Yes,No,21,Yes,Yes,Fiber optic,No internet service,No,Yes,No,Yes,No internet service,Two year,No,Electronic check,23.34,484.02,No
+CUST0179,Female,0,No,Yes,15,Yes,No,Fiber optic,Yes,Yes,Yes,Yes,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),24.33,367.8,No
+CUST0180,Female,0,No,Yes,12,Yes,No,DSL,No internet service,Yes,No internet service,No internet service,Yes,Yes,Two year,Yes,Bank transfer (automatic),46.13,527.52,Yes
+CUST0181,Female,1,No,No,16,Yes,No,DSL,Yes,Yes,Yes,No internet service,No internet service,Yes,One year,Yes,Credit card (automatic),28.35,446.72,No
+CUST0182,Male,0,Yes,Yes,14,Yes,Yes,DSL,No internet service,No internet service,No internet service,No internet service,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),74.19,1061.21,Yes
+CUST0183,Male,0,Yes,Yes,54,Yes,No,DSL,No,No,Yes,No internet service,No internet service,No,Month-to-month,Yes,Electronic check,32.37,1769.36,No
+CUST0184,Female,0,No,Yes,4,Yes,No,DSL,Yes,Yes,No internet service,Yes,Yes,No internet service,Month-to-month,Yes,Electronic check,84.82,351.39,No
+CUST0185,Male,0,Yes,Yes,45,Yes,Yes,Fiber optic,No internet service,No internet service,Yes,No internet service,No internet service,Yes,Two year,Yes,Credit card (automatic),97.72,4634.09,No
+CUST0186,Male,0,No,No,69,Yes,Yes,Fiber optic,No,Yes,No internet service,No,Yes,No internet service,Month-to-month,No,Mailed check,117.05,7959.04,No
+CUST0187,Male,0,Yes,No,55,Yes,No,DSL,No internet service,No,Yes,No,No internet service,Yes,Month-to-month,Yes,Mailed check,114.84,6238.35,No
+CUST0188,Male,0,Yes,No,29,Yes,Yes,DSL,Yes,No internet service,No internet service,Yes,Yes,Yes,One year,Yes,Mailed check,47.34,1372.13,No
+CUST0189,Male,0,No,Yes,4,Yes,No,DSL,No internet service,No internet service,Yes,No internet service,No internet service,Yes,Two year,No,Mailed check,22.94,92.73,No
+CUST0190,Male,0,Yes,No,60,Yes,Yes,Fiber optic,No internet service,No internet service,Yes,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),52.94,2977.34,No
+CUST0191,Female,1,No,No,0,Yes,Yes,DSL,No internet service,No,No,No,Yes,No internet service,One year,No,Electronic check,90.85,0.0,Yes
+CUST0192,Female,0,No,No,49,Yes,No,Fiber optic,Yes,No internet service,No internet service,No internet service,Yes,No,Month-to-month,No,Electronic check,25.98,1206.19,No
+CUST0193,Female,0,No,No,48,Yes,Yes,DSL,No internet service,Yes,No internet service,No internet service,No internet service,Yes,Two year,No,Credit card (automatic),55.97,2637.49,No
+CUST0194,Male,0,Yes,No,14,Yes,No,DSL,No internet service,No internet service,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),49.8,750.0,Yes
+CUST0195,Female,0,Yes,No,54,Yes,No,No,No internet service,No internet service,Yes,No internet service,Yes,Yes,Month-to-month,Yes,Electronic check,41.93,2294.19,No
+CUST0196,Male,0,No,Yes,12,No,No phone service,DSL,No,No internet service,No internet service,No,No,No internet service,Two year,No,Electronic check,90.61,1075.03,No
+CUST0197,Male,1,Yes,Yes,16,Yes,Yes,DSL,Yes,Yes,No internet service,No internet service,No internet service,Yes,Month-to-month,No,Electronic check,85.91,1389.06,Yes
+CUST0198,Male,0,Yes,No,59,No,No phone service,DSL,Yes,Yes,Yes,Yes,No internet service,No internet service,Month-to-month,No,Electronic check,73.55,4456.84,No
+CUST0199,Male,0,Yes,Yes,71,Yes,No,No,No internet service,No internet service,No internet service,Yes,No,No internet service,One year,Yes,Electronic check,111.08,7804.6,No
+CUST0200,Female,0,No,No,19,No,No phone service,Fiber optic,No internet service,No internet service,No internet service,No,No internet service,No internet service,Month-to-month,Yes,Electronic check,30.31,571.07,No
+CUST0201,Male,0,Yes,No,67,No,No phone service,Fiber optic,Yes,No internet service,No internet service,Yes,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),34.97,2418.49,No
+CUST0202,Female,1,Yes,No,66,Yes,No,No,No internet service,No internet service,No,No internet service,No,Yes,One year,Yes,Credit card (automatic),58.34,3579.9,No
+CUST0203,Male,0,No,No,56,Yes,No,DSL,No internet service,No internet service,No,No,No,No internet service,One year,Yes,Credit card (automatic),85.59,4823.78,No
+CUST0204,Female,0,Yes,No,10,No,No phone service,No,Yes,Yes,Yes,Yes,Yes,Yes,One year,No,Mailed check,78.41,790.04,No
+CUST0205,Male,0,No,Yes,21,No,No phone service,DSL,Yes,No,No internet service,No internet service,No,No internet service,Month-to-month,Yes,Electronic check,27.4,599.04,No
+CUST0206,Male,0,No,Yes,49,No,No phone service,Fiber optic,No internet service,Yes,Yes,No internet service,No internet service,No internet service,One year,No,Credit card (automatic),115.84,6114.49,No
+CUST0207,Female,1,No,No,72,Yes,No,Fiber optic,No internet service,Yes,No internet service,No internet service,Yes,Yes,Two year,No,Credit card (automatic),50.51,3808.81,No
+CUST0208,Female,0,No,No,59,Yes,No,Fiber optic,Yes,Yes,No internet service,No,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),55.9,3300.1,No
+CUST0209,Male,0,Yes,Yes,30,Yes,No,No,No internet service,No internet service,No internet service,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,82.36,2340.13,No
+CUST0210,Female,0,Yes,No,17,Yes,Yes,DSL,No internet service,No internet service,Yes,Yes,No,Yes,Month-to-month,No,Electronic check,114.52,1974.33,No
+CUST0211,Male,0,Yes,No,70,Yes,No,No,No internet service,No internet service,Yes,No internet service,Yes,No internet service,Month-to-month,Yes,Mailed check,86.27,6361.91,No
+CUST0212,Female,0,Yes,No,20,Yes,No,Fiber optic,No internet service,No,No,No internet service,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),115.48,2469.39,No
+CUST0213,Female,1,No,No,24,Yes,No,Fiber optic,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,One year,No,Electronic check,38.76,978.66,No
+CUST0214,Male,0,No,No,70,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No,No internet service,Two year,No,Credit card (automatic),81.88,5446.37,No
+CUST0215,Female,0,No,Yes,41,Yes,No,DSL,Yes,No internet service,No,Yes,Yes,No internet service,Month-to-month,No,Bank transfer (automatic),102.89,4361.97,No
+CUST0216,Male,0,No,No,19,Yes,No,No,No internet service,No internet service,No internet service,No internet service,Yes,Yes,One year,No,Bank transfer (automatic),70.9,1429.04,No
+CUST0217,Male,0,No,No,0,Yes,No,Fiber optic,Yes,No internet service,Yes,Yes,No internet service,Yes,Month-to-month,Yes,Electronic check,56.22,0.0,Yes
+CUST0218,Male,1,Yes,No,31,Yes,Yes,Fiber optic,No internet service,No internet service,No,Yes,Yes,No internet service,Month-to-month,No,Credit card (automatic),118.48,3782.04,No
+CUST0219,Male,0,Yes,No,71,Yes,Yes,DSL,Yes,No,Yes,No,No internet service,Yes,One year,No,Bank transfer (automatic),34.1,2421.16,No
+CUST0220,Female,0,No,Yes,31,Yes,No,Fiber optic,No internet service,No internet service,No internet service,No,No,No internet service,Month-to-month,No,Electronic check,61.09,1935.29,No
+CUST0221,Male,0,Yes,Yes,51,Yes,No,Fiber optic,Yes,No,Yes,No internet service,Yes,Yes,Two year,No,Bank transfer (automatic),107.34,5294.24,No
+CUST0222,Male,0,No,Yes,18,No,No phone service,Fiber optic,Yes,No,Yes,Yes,No internet service,Yes,Month-to-month,No,Bank transfer (automatic),110.05,1850.58,No
+CUST0223,Female,0,No,No,56,Yes,No,DSL,Yes,Yes,No internet service,No internet service,No,No internet service,Month-to-month,No,Credit card (automatic),118.04,6956.84,No
+CUST0224,Male,0,No,No,56,Yes,Yes,DSL,No internet service,No internet service,No internet service,No internet service,Yes,No internet service,Month-to-month,Yes,Electronic check,108.48,6505.61,No
+CUST0225,Female,0,No,Yes,44,Yes,Yes,No,No internet service,No internet service,Yes,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),25.1,1167.45,No
+CUST0226,Male,0,No,No,56,Yes,No,DSL,Yes,No internet service,Yes,No internet service,Yes,No internet service,Two year,Yes,Mailed check,112.98,6158.75,No
+CUST0227,Female,0,No,No,42,Yes,No,Fiber optic,No internet service,No,No internet service,No,No,Yes,One year,Yes,Electronic check,62.82,2466.85,No
+CUST0228,Female,0,No,No,27,No,No phone service,No,No internet service,Yes,Yes,No,No,No,Month-to-month,No,Electronic check,85.16,2218.43,No
+CUST0229,Female,0,Yes,No,53,Yes,No,DSL,No,No internet service,Yes,Yes,No,Yes,Month-to-month,No,Electronic check,59.43,3322.57,No
+CUST0230,Male,0,Yes,Yes,60,Yes,No,DSL,No internet service,No,No internet service,Yes,No internet service,No internet service,One year,Yes,Electronic check,101.37,6233.83,Yes
+CUST0231,Male,0,No,Yes,61,Yes,No,Fiber optic,No,No internet service,Yes,No internet service,Yes,Yes,One year,Yes,Mailed check,77.59,5086.41,No
+CUST0232,Female,0,No,No,15,Yes,No,DSL,Yes,Yes,No internet service,No,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),104.55,1528.78,No
+CUST0233,Male,0,No,Yes,49,Yes,No,Fiber optic,No internet service,No internet service,No,No,No internet service,Yes,Month-to-month,Yes,Electronic check,39.38,1945.51,No
+CUST0234,Female,0,No,No,0,Yes,No,Fiber optic,Yes,No internet service,Yes,Yes,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),38.5,0.0,No
+CUST0235,Male,0,No,Yes,41,Yes,No,Fiber optic,No internet service,No internet service,Yes,No,No internet service,No internet service,Month-to-month,No,Electronic check,64.04,2513.89,No
+CUST0236,Female,0,No,Yes,41,No,No phone service,Fiber optic,No internet service,Yes,Yes,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),20.48,902.03,No
+CUST0237,Female,0,No,Yes,26,Yes,Yes,Fiber optic,No internet service,No internet service,Yes,Yes,No internet service,Yes,Month-to-month,No,Credit card (automatic),89.29,2355.86,No
+CUST0238,Male,0,Yes,No,72,Yes,Yes,Fiber optic,No internet service,No internet service,Yes,No internet service,No,No internet service,Month-to-month,Yes,Credit card (automatic),49.61,3290.68,No
+CUST0239,Male,0,Yes,Yes,64,No,No phone service,DSL,No internet service,No internet service,No internet service,No internet service,No,Yes,Month-to-month,No,Bank transfer (automatic),75.73,4478.49,No
+CUST0240,Female,0,Yes,Yes,2,Yes,No,Fiber optic,No internet service,No internet service,No internet service,No internet service,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),27.0,57.3,Yes
+CUST0241,Male,0,Yes,No,15,Yes,No,No,Yes,Yes,No,Yes,No,Yes,Two year,No,Electronic check,37.06,568.82,No
+CUST0242,Female,0,No,No,15,Yes,No,Fiber optic,Yes,No,No internet service,No internet service,No internet service,Yes,One year,No,Electronic check,82.29,1286.31,No
+CUST0243,Male,0,Yes,No,65,Yes,Yes,Fiber optic,No internet service,Yes,No internet service,Yes,Yes,No internet service,Month-to-month,No,Mailed check,50.57,3436.42,No
+CUST0244,Female,0,Yes,Yes,37,Yes,No,DSL,No,No,No internet service,No,No internet service,Yes,Month-to-month,No,Electronic check,41.47,1514.86,No
+CUST0245,Female,0,Yes,No,53,Yes,Yes,DSL,Yes,No internet service,Yes,No internet service,Yes,No,Month-to-month,Yes,Mailed check,42.88,2381.22,Yes
+CUST0246,Male,0,No,Yes,59,Yes,No,DSL,Yes,No,Yes,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,41.48,2618.65,No
+CUST0247,Female,0,No,No,56,Yes,No,DSL,No internet service,Yes,Yes,Yes,Yes,No internet service,One year,Yes,Credit card (automatic),82.29,4366.53,No
+CUST0248,Male,0,Yes,Yes,6,Yes,No,No,Yes,Yes,Yes,No internet service,Yes,No internet service,Month-to-month,No,Credit card (automatic),36.77,229.94,Yes
+CUST0249,Female,0,No,No,10,Yes,No,DSL,Yes,Yes,Yes,Yes,No internet service,No internet service,Two year,Yes,Credit card (automatic),56.27,545.4,No
+CUST0250,Male,0,No,No,28,Yes,Yes,Fiber optic,Yes,Yes,No internet service,No internet service,No internet service,Yes,Two year,Yes,Bank transfer (automatic),88.79,2415.11,Yes
+CUST0251,Male,0,No,Yes,24,Yes,No,DSL,No,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,71.37,1688.97,No
+CUST0252,Male,1,No,Yes,54,Yes,No,DSL,No internet service,Yes,Yes,No internet service,No internet service,Yes,Month-to-month,Yes,Electronic check,79.73,4555.97,No
+CUST0253,Male,1,No,Yes,11,No,No phone service,Fiber optic,No,No internet service,No,No internet service,Yes,Yes,Month-to-month,No,Bank transfer (automatic),45.09,458.06,No
+CUST0254,Male,0,Yes,No,27,Yes,No,DSL,No internet service,Yes,No,No internet service,No internet service,Yes,One year,No,Bank transfer (automatic),113.27,3025.96,No
+CUST0255,Female,0,No,Yes,17,Yes,No,Fiber optic,No internet service,Yes,No,No internet service,No,No internet service,Month-to-month,No,Mailed check,61.39,1073.69,No
+CUST0256,Male,0,Yes,No,13,Yes,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No,One year,No,Mailed check,48.7,593.64,No
+CUST0257,Female,0,Yes,No,12,Yes,Yes,No,No internet service,Yes,Yes,No internet service,No,No internet service,One year,No,Mailed check,110.43,1387.13,No
+CUST0258,Male,0,No,No,14,Yes,Yes,DSL,No internet service,No,No internet service,Yes,Yes,No,Month-to-month,Yes,Electronic check,85.53,1282.08,Yes
+CUST0259,Male,0,No,No,41,Yes,Yes,Fiber optic,No internet service,No internet service,No internet service,No internet service,No internet service,No,Month-to-month,No,Electronic check,81.39,3118.58,No
+CUST0260,Female,0,No,No,29,Yes,Yes,DSL,Yes,No internet service,No internet service,Yes,No internet service,No,Month-to-month,Yes,Mailed check,108.67,2976.44,No
+CUST0261,Female,0,Yes,Yes,31,Yes,No,No,Yes,No internet service,No internet service,No internet service,Yes,Yes,Month-to-month,No,Bank transfer (automatic),25.85,862.14,No
+CUST0262,Male,1,Yes,No,34,Yes,No,Fiber optic,No internet service,Yes,No internet service,Yes,No internet service,No,One year,No,Credit card (automatic),103.77,3357.62,No
+CUST0263,Male,0,Yes,No,54,Yes,Yes,DSL,No internet service,No internet service,No,Yes,No internet service,No internet service,One year,Yes,Bank transfer (automatic),87.79,4421.28,No
+CUST0264,Female,0,No,No,62,Yes,Yes,DSL,No internet service,No internet service,Yes,No internet service,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),56.0,3723.2,No
+CUST0265,Female,0,No,No,38,Yes,Yes,DSL,No internet service,No internet service,No internet service,Yes,No internet service,Yes,One year,Yes,Credit card (automatic),45.64,1843.27,No
+CUST0266,Female,0,No,No,46,Yes,No,DSL,Yes,Yes,Yes,No,Yes,No internet service,Month-to-month,Yes,Electronic check,30.48,1437.01,Yes
+CUST0267,Male,0,No,Yes,53,Yes,Yes,No,No internet service,No,No internet service,No internet service,Yes,Yes,One year,No,Bank transfer (automatic),114.11,6097.6,No
+CUST0268,Male,0,Yes,No,50,Yes,No,Fiber optic,No,Yes,No,Yes,No internet service,Yes,Month-to-month,Yes,Mailed check,34.19,1824.17,No
+CUST0269,Female,0,Yes,No,9,Yes,No,No,No internet service,Yes,No,Yes,Yes,Yes,One year,Yes,Bank transfer (automatic),45.94,423.75,No
+CUST0270,Female,0,Yes,No,71,Yes,Yes,DSL,Yes,No internet service,No,No,Yes,No,One year,Yes,Electronic check,89.11,6487.15,No
+CUST0271,Male,1,Yes,No,12,Yes,No,Fiber optic,Yes,Yes,No internet service,Yes,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),91.02,1152.3,No
+CUST0272,Male,0,Yes,No,30,Yes,No,DSL,No internet service,No,Yes,Yes,Yes,No internet service,One year,Yes,Credit card (automatic),36.08,1108.94,No
+CUST0273,Male,0,Yes,No,47,Yes,Yes,Fiber optic,No internet service,Yes,Yes,Yes,No internet service,Yes,Two year,Yes,Electronic check,101.41,4769.07,No
+CUST0274,Female,0,Yes,No,29,Yes,Yes,DSL,No internet service,No,Yes,No,No internet service,No internet service,Month-to-month,Yes,Electronic check,71.03,2023.52,No
+CUST0275,Male,0,No,Yes,17,Yes,No,DSL,Yes,Yes,No internet service,Yes,Yes,Yes,One year,Yes,Electronic check,104.85,1783.34,No
+CUST0276,Male,0,Yes,No,67,Yes,No,Fiber optic,Yes,No,No internet service,Yes,No internet service,No internet service,Two year,Yes,Credit card (automatic),28.73,1931.83,No
+CUST0277,Male,1,Yes,Yes,5,Yes,No,DSL,No internet service,Yes,Yes,No internet service,Yes,No internet service,Two year,Yes,Bank transfer (automatic),24.28,118.7,No
+CUST0278,Female,1,Yes,Yes,17,Yes,No,Fiber optic,No,No internet service,No internet service,No internet service,No internet service,No,Month-to-month,No,Electronic check,83.7,1411.09,No
+CUST0279,Male,0,Yes,No,72,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,Yes,One year,Yes,Credit card (automatic),35.0,2641.71,No
+CUST0280,Male,0,No,No,53,Yes,No,DSL,No internet service,No internet service,No internet service,Yes,No internet service,No internet service,Two year,Yes,Mailed check,72.49,3790.65,No
+CUST0281,Male,0,Yes,No,6,Yes,No,No,No,Yes,Yes,No internet service,Yes,No internet service,One year,No,Mailed check,21.41,118.71,Yes
+CUST0282,Male,0,Yes,No,55,Yes,Yes,Fiber optic,No internet service,Yes,No,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,97.99,5202.34,No
+CUST0283,Female,0,Yes,No,70,Yes,No,Fiber optic,No,Yes,No internet service,No,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),109.95,7366.16,No
+CUST0284,Male,0,No,No,7,Yes,No,Fiber optic,No internet service,Yes,No internet service,No,Yes,No internet service,One year,No,Mailed check,103.89,761.39,Yes
+CUST0285,Male,0,No,No,30,Yes,No,Fiber optic,No internet service,Yes,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,115.84,3447.01,No
+CUST0286,Female,0,Yes,No,34,Yes,Yes,Fiber optic,No internet service,No,No internet service,No internet service,No internet service,Yes,Month-to-month,No,Mailed check,110.31,3618.71,No
+CUST0287,Male,0,Yes,No,9,No,No phone service,No,No internet service,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Credit card (automatic),64.4,608.41,No
+CUST0288,Female,0,Yes,No,14,Yes,Yes,Fiber optic,No,Yes,No,No internet service,Yes,No internet service,One year,No,Mailed check,59.83,773.19,No
+CUST0289,Female,0,Yes,No,12,Yes,No,DSL,No internet service,No,No internet service,Yes,Yes,No internet service,Month-to-month,No,Credit card (automatic),109.62,1246.88,No
+CUST0290,Male,0,No,No,13,Yes,No,DSL,No internet service,No internet service,No internet service,Yes,No,No internet service,Two year,Yes,Bank transfer (automatic),112.69,1541.61,No
+CUST0291,Female,1,No,No,29,Yes,No,Fiber optic,No internet service,Yes,Yes,Yes,No,No,One year,No,Credit card (automatic),117.28,3428.68,No
+CUST0292,Male,0,No,No,33,Yes,No,DSL,No internet service,No,No internet service,Yes,No internet service,No internet service,Two year,Yes,Electronic check,96.83,3335.3,No
+CUST0293,Female,0,Yes,No,17,Yes,No,DSL,No internet service,Yes,Yes,No,No internet service,No,Two year,No,Credit card (automatic),40.2,720.38,No
+CUST0294,Male,1,Yes,No,21,No,No phone service,DSL,No internet service,Yes,No internet service,No internet service,No internet service,Yes,Month-to-month,Yes,Electronic check,114.5,2574.53,Yes
+CUST0295,Female,0,Yes,No,14,No,No phone service,Fiber optic,No internet service,No,Yes,Yes,Yes,No,One year,Yes,Electronic check,114.71,1493.76,No
+CUST0296,Female,0,Yes,No,58,Yes,Yes,DSL,Yes,No internet service,Yes,No internet service,No,No internet service,Month-to-month,Yes,Electronic check,86.61,5263.89,Yes
+CUST0297,Female,0,No,Yes,15,Yes,Yes,Fiber optic,No,No internet service,No internet service,Yes,No internet service,No,Two year,Yes,Electronic check,105.73,1638.92,No
+CUST0298,Male,0,Yes,Yes,66,Yes,Yes,Fiber optic,No internet service,No internet service,No internet service,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),76.12,4788.42,No
+CUST0299,Male,0,Yes,No,39,Yes,Yes,Fiber optic,Yes,No,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),114.41,4770.19,No
+CUST0300,Male,0,No,No,58,Yes,No,DSL,No internet service,Yes,No internet service,No internet service,Yes,No internet service,Two year,No,Credit card (automatic),29.39,1678.49,No
+CUST0301,Male,0,Yes,Yes,46,No,No phone service,Fiber optic,No internet service,Yes,Yes,No,Yes,No internet service,Month-to-month,Yes,Electronic check,106.4,5197.94,No
+CUST0302,Female,0,Yes,No,19,Yes,Yes,Fiber optic,Yes,Yes,Yes,No internet service,No internet service,No internet service,Two year,No,Credit card (automatic),25.55,493.61,No
+CUST0303,Male,0,Yes,No,43,Yes,Yes,Fiber optic,No internet service,Yes,No,Yes,Yes,No,Month-to-month,No,Bank transfer (automatic),53.91,2328.05,No
+CUST0304,Female,1,Yes,Yes,20,Yes,No,Fiber optic,No internet service,Yes,No,Yes,No internet service,No internet service,Month-to-month,No,Electronic check,33.53,634.07,No
+CUST0305,Female,0,Yes,No,8,Yes,Yes,DSL,No internet service,No,No,No,Yes,No internet service,Month-to-month,Yes,Mailed check,67.91,579.3,No
+CUST0306,Male,0,Yes,No,18,Yes,Yes,No,No,No,No internet service,No,Yes,No internet service,Month-to-month,No,Bank transfer (automatic),43.22,785.01,No
+CUST0307,Male,0,Yes,No,20,No,No phone service,DSL,No internet service,Yes,No internet service,No internet service,Yes,No internet service,One year,No,Electronic check,115.21,2122.11,No
+CUST0308,Female,0,Yes,No,9,Yes,No,Fiber optic,No,No internet service,Yes,Yes,Yes,No,Two year,No,Mailed check,75.93,630.7,No
+CUST0309,Male,0,Yes,Yes,1,Yes,Yes,Fiber optic,No internet service,No,No,No internet service,No internet service,Yes,Month-to-month,No,Bank transfer (automatic),109.77,114.65,Yes
+CUST0310,Male,0,No,No,68,Yes,No,DSL,Yes,No internet service,No internet service,No internet service,Yes,No internet service,One year,Yes,Electronic check,47.81,3075.23,No
+CUST0311,Female,0,Yes,No,37,No,No phone service,Fiber optic,No internet service,Yes,No,Yes,No internet service,Yes,Two year,Yes,Mailed check,22.6,849.41,Yes
+CUST0312,Female,0,No,No,29,Yes,No,DSL,No internet service,No internet service,Yes,Yes,No internet service,Yes,One year,No,Bank transfer (automatic),97.57,2911.51,Yes
+CUST0313,Male,1,No,No,67,Yes,Yes,Fiber optic,No internet service,Yes,No,No,No,No,Month-to-month,Yes,Bank transfer (automatic),90.24,5832.64,No
+CUST0314,Male,0,Yes,Yes,16,Yes,No,Fiber optic,No,No,No,No internet service,Yes,No internet service,Two year,No,Credit card (automatic),74.55,1206.03,No
+CUST0315,Male,0,No,Yes,29,Yes,No,DSL,No internet service,Yes,Yes,No internet service,No,No internet service,Month-to-month,Yes,Credit card (automatic),101.53,2822.01,No
+CUST0316,Female,0,Yes,No,61,No,No phone service,DSL,No internet service,Yes,No internet service,No internet service,No internet service,No internet service,One year,Yes,Bank transfer (automatic),104.01,6797.68,No
+CUST0317,Female,0,Yes,No,46,Yes,No,Fiber optic,Yes,No internet service,Yes,No,No internet service,No internet service,One year,Yes,Bank transfer (automatic),78.79,3833.2,Yes
+CUST0318,Female,0,Yes,Yes,29,No,No phone service,DSL,No internet service,Yes,No internet service,Yes,Yes,No internet service,One year,Yes,Bank transfer (automatic),116.59,3266.45,No
+CUST0319,Female,0,Yes,No,18,Yes,No,No,No internet service,Yes,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),91.97,1663.09,No
+CUST0320,Female,0,Yes,No,2,Yes,No,Fiber optic,No internet service,No internet service,No internet service,Yes,No,Yes,Month-to-month,Yes,Electronic check,87.69,175.4,No
+CUST0321,Male,0,Yes,No,6,Yes,No,Fiber optic,No internet service,Yes,Yes,No internet service,No,No internet service,One year,No,Bank transfer (automatic),56.14,361.63,No
+CUST0322,Male,1,No,No,11,Yes,No,DSL,No internet service,No internet service,Yes,Yes,Yes,Yes,Month-to-month,Yes,Bank transfer (automatic),20.23,218.76,No
+CUST0323,Female,0,Yes,Yes,57,Yes,Yes,Fiber optic,No internet service,No internet service,Yes,Yes,No internet service,Yes,Month-to-month,No,Mailed check,44.09,2538.15,No
+CUST0324,Female,0,No,No,46,Yes,No,No,No internet service,Yes,No,No internet service,Yes,Yes,One year,Yes,Credit card (automatic),96.39,4738.08,No
+CUST0325,Female,1,No,No,31,Yes,No,DSL,Yes,No,Yes,No,Yes,No internet service,One year,Yes,Bank transfer (automatic),90.99,2668.51,No
+CUST0326,Male,0,No,No,57,Yes,No,DSL,No internet service,Yes,No internet service,No internet service,Yes,No internet service,Month-to-month,Yes,Mailed check,53.1,3051.15,No
+CUST0327,Male,1,Yes,No,11,No,No phone service,DSL,No internet service,No internet service,Yes,No,No internet service,No internet service,Month-to-month,Yes,Electronic check,82.56,850.86,No
+CUST0328,Male,0,No,No,15,Yes,Yes,Fiber optic,No internet service,Yes,Yes,No internet service,No,No internet service,Two year,No,Electronic check,39.53,604.1,No
+CUST0329,Male,1,No,Yes,28,Yes,Yes,Fiber optic,No internet service,Yes,No,No internet service,Yes,No internet service,Month-to-month,No,Mailed check,46.36,1270.18,No
+CUST0330,Female,0,No,Yes,66,Yes,No,Fiber optic,Yes,Yes,No internet service,No internet service,No,Yes,Month-to-month,Yes,Mailed check,114.74,8139.45,No
+CUST0331,Female,0,Yes,No,44,Yes,No,Fiber optic,No,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,61.32,2661.56,No
+CUST0332,Male,0,No,No,62,Yes,No,DSL,No internet service,No internet service,No internet service,No internet service,Yes,No internet service,Month-to-month,Yes,Electronic check,44.5,2598.4,No
+CUST0333,Male,0,No,No,18,Yes,Yes,DSL,No,No internet service,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Electronic check,68.71,1302.87,No
+CUST0334,Female,0,Yes,No,61,Yes,Yes,DSL,Yes,No internet service,No internet service,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),58.7,3764.53,No
+CUST0335,Male,1,Yes,No,5,Yes,No,No,Yes,No internet service,No internet service,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),92.95,479.24,No
+CUST0336,Female,0,Yes,No,16,Yes,Yes,Fiber optic,No internet service,No,Yes,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,116.21,1933.38,Yes
+CUST0337,Female,0,No,Yes,38,Yes,No,Fiber optic,No,No internet service,No internet service,Yes,No internet service,Yes,Month-to-month,No,Electronic check,79.17,2895.2,Yes
+CUST0338,Male,0,Yes,No,3,Yes,Yes,Fiber optic,Yes,No internet service,No internet service,Yes,No,No,Month-to-month,Yes,Electronic check,79.11,242.72,Yes
+CUST0339,Male,0,Yes,No,62,Yes,Yes,DSL,Yes,No,Yes,No internet service,No internet service,No,Two year,Yes,Electronic check,56.48,3242.92,No
+CUST0340,Female,0,No,No,63,Yes,Yes,DSL,No,No internet service,No internet service,Yes,No internet service,Yes,One year,Yes,Mailed check,76.46,4583.37,No
+CUST0341,Female,1,Yes,Yes,39,Yes,No,DSL,Yes,No internet service,No,No internet service,No,Yes,Month-to-month,Yes,Electronic check,51.93,2165.35,No
+CUST0342,Male,0,Yes,No,22,Yes,No,No,No internet service,Yes,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,20.11,459.35,No
+CUST0343,Female,0,No,No,7,Yes,No,Fiber optic,No internet service,No,Yes,Yes,No internet service,No internet service,Month-to-month,No,Credit card (automatic),106.61,714.11,Yes
+CUST0344,Female,0,No,No,45,Yes,No,Fiber optic,Yes,Yes,No internet service,No internet service,Yes,No internet service,Month-to-month,Yes,Mailed check,62.94,2656.19,No
+CUST0345,Female,0,No,No,39,No,No phone service,DSL,No internet service,No internet service,No internet service,Yes,No internet service,Yes,One year,No,Credit card (automatic),69.21,2893.07,No
+CUST0346,Male,0,No,No,55,Yes,Yes,DSL,Yes,No,Yes,No internet service,No,Yes,Month-to-month,No,Electronic check,28.35,1462.5,No
+CUST0347,Female,0,Yes,No,43,Yes,No,Fiber optic,Yes,No internet service,No,No internet service,Yes,No,One year,No,Electronic check,103.71,4286.19,Yes
+CUST0348,Female,0,No,No,9,Yes,Yes,Fiber optic,No internet service,No,Yes,Yes,No internet service,No,Two year,No,Credit card (automatic),37.03,316.35,Yes
+CUST0349,Male,1,No,No,8,Yes,Yes,No,No internet service,No internet service,Yes,Yes,No internet service,Yes,Month-to-month,Yes,Mailed check,61.06,449.98,Yes
+CUST0350,Male,0,Yes,Yes,57,Yes,No,Fiber optic,No internet service,Yes,No internet service,Yes,No internet service,No internet service,Two year,Yes,Bank transfer (automatic),104.03,5753.37,No
+CUST0351,Female,0,Yes,No,11,Yes,Yes,Fiber optic,Yes,No internet service,No,No,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),65.78,778.48,No
+CUST0352,Male,0,Yes,No,68,Yes,No,Fiber optic,No,No,No,Yes,No internet service,No internet service,Month-to-month,No,Bank transfer (automatic),113.12,7497.58,No
+CUST0353,Male,1,Yes,Yes,7,Yes,No,No,No,Yes,Yes,No internet service,Yes,No,Two year,No,Electronic check,40.93,286.71,Yes
+CUST0354,Male,0,Yes,No,53,No,No phone service,Fiber optic,No,Yes,No internet service,Yes,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),91.52,5041.43,No
+CUST0355,Female,1,Yes,No,71,Yes,No,Fiber optic,No internet service,Yes,Yes,No internet service,No internet service,Yes,One year,Yes,Electronic check,117.8,8432.16,No
+CUST0356,Female,0,No,Yes,32,Yes,No,No,Yes,No,No internet service,Yes,No internet service,Yes,One year,Yes,Electronic check,74.96,2492.21,No
+CUST0357,Male,1,Yes,No,4,Yes,No,DSL,No internet service,No internet service,Yes,No internet service,No,No internet service,Month-to-month,Yes,Electronic check,89.22,366.11,Yes
+CUST0358,Female,0,No,No,63,No,No phone service,No,No internet service,No internet service,Yes,Yes,Yes,No,Two year,No,Credit card (automatic),59.32,3802.07,No
+CUST0359,Male,0,No,No,13,Yes,Yes,DSL,No internet service,No internet service,No internet service,No,Yes,No internet service,Month-to-month,Yes,Bank transfer (automatic),95.13,1266.3,No
+CUST0360,Female,0,No,Yes,38,Yes,Yes,Fiber optic,No,No internet service,Yes,No internet service,No,No internet service,Two year,Yes,Electronic check,110.89,4415.52,No
+CUST0361,Female,0,No,No,71,Yes,Yes,Fiber optic,No internet service,No,No internet service,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,90.31,6627.65,No
+CUST0362,Female,0,Yes,No,54,Yes,No,Fiber optic,Yes,No internet service,Yes,No internet service,No internet service,Yes,Month-to-month,Yes,Bank transfer (automatic),113.59,6420.21,No
+CUST0363,Male,1,No,No,3,Yes,No,Fiber optic,No internet service,No internet service,No internet service,Yes,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),78.87,223.19,No
+CUST0364,Female,1,Yes,Yes,59,Yes,Yes,Fiber optic,No,Yes,No internet service,No internet service,Yes,Yes,Two year,No,Electronic check,77.71,4715.23,No
+CUST0365,Male,0,No,No,11,Yes,No,DSL,No internet service,No internet service,No internet service,No internet service,No,No internet service,Month-to-month,Yes,Electronic check,50.46,576.11,No
+CUST0366,Female,0,Yes,No,54,No,No phone service,DSL,No internet service,No,Yes,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),90.96,4754.63,No
+CUST0367,Male,0,Yes,Yes,45,Yes,No,DSL,No internet service,No internet service,No internet service,Yes,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),108.2,5160.81,No
+CUST0368,Male,0,No,Yes,21,Yes,No,Fiber optic,No internet service,No internet service,No internet service,Yes,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),84.63,1721.7,No
+CUST0369,Male,0,Yes,Yes,30,Yes,No,Fiber optic,No internet service,No internet service,Yes,Yes,No,No,Month-to-month,Yes,Electronic check,43.3,1245.76,No
+CUST0370,Female,0,No,No,8,Yes,No,DSL,No internet service,Yes,Yes,Yes,Yes,Yes,Month-to-month,Yes,Electronic check,74.41,630.24,No
+CUST0371,Male,0,Yes,Yes,72,Yes,No,No,Yes,No internet service,No internet service,Yes,Yes,No,Two year,Yes,Mailed check,95.59,6603.9,No
+CUST0372,Female,0,Yes,No,17,Yes,No,Fiber optic,No internet service,Yes,Yes,No internet service,No internet service,No,Month-to-month,Yes,Electronic check,113.94,1910.79,Yes
+CUST0373,Male,1,No,No,22,Yes,Yes,Fiber optic,No internet service,No internet service,No internet service,No internet service,Yes,No internet service,One year,No,Credit card (automatic),35.66,767.94,No
+CUST0374,Male,0,No,No,36,Yes,No,Fiber optic,No internet service,Yes,No internet service,No internet service,No internet service,No,One year,No,Electronic check,32.75,1254.09,No
+CUST0375,Female,1,Yes,No,49,Yes,Yes,DSL,No,No internet service,Yes,No,Yes,Yes,Month-to-month,No,Bank transfer (automatic),61.29,2981.7,No
+CUST0376,Male,0,Yes,Yes,36,Yes,No,Fiber optic,No internet service,No internet service,No internet service,Yes,Yes,Yes,One year,Yes,Credit card (automatic),32.56,1208.6,No
+CUST0377,Female,0,Yes,No,36,Yes,Yes,Fiber optic,Yes,Yes,No internet service,No internet service,No internet service,Yes,Two year,No,Credit card (automatic),118.04,4449.36,No
+CUST0378,Female,0,No,No,42,Yes,Yes,DSL,No internet service,No,Yes,Yes,Yes,No internet service,One year,No,Bank transfer (automatic),62.43,2675.72,No
+CUST0379,Male,0,No,No,62,Yes,Yes,No,Yes,No internet service,No internet service,No,Yes,Yes,Month-to-month,Yes,Credit card (automatic),73.36,4871.21,No
+CUST0380,Male,0,Yes,No,28,Yes,No,Fiber optic,Yes,No,Yes,No,No internet service,Yes,One year,Yes,Electronic check,42.71,1253.76,No
+CUST0381,Male,1,Yes,No,60,Yes,Yes,Fiber optic,No,Yes,No,No internet service,No internet service,Yes,One year,Yes,Mailed check,64.91,3832.42,No
+CUST0382,Female,0,Yes,Yes,57,Yes,Yes,No,Yes,Yes,No internet service,No internet service,No,No internet service,Month-to-month,No,Electronic check,118.47,7239.87,No
+CUST0383,Female,0,Yes,No,70,No,No phone service,No,No,No,Yes,Yes,Yes,No internet service,One year,Yes,Credit card (automatic),68.87,4839.86,No
+CUST0384,Male,0,No,No,66,No,No phone service,DSL,No internet service,No internet service,No internet service,No,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),20.88,1272.81,No
+CUST0385,Male,0,No,No,58,Yes,No,Fiber optic,Yes,No internet service,Yes,Yes,No internet service,No,One year,No,Electronic check,44.25,2467.95,No
+CUST0386,Male,0,Yes,Yes,18,Yes,Yes,Fiber optic,No internet service,Yes,No,No,No internet service,Yes,Two year,Yes,Electronic check,117.85,2162.62,Yes
+CUST0387,Male,0,No,No,56,Yes,No,DSL,Yes,No,Yes,No internet service,No internet service,No internet service,Two year,No,Mailed check,118.91,6293.32,No
+CUST0388,Female,0,Yes,No,53,Yes,No,DSL,No internet service,No,No internet service,Yes,No internet service,Yes,Two year,No,Electronic check,41.05,2204.91,No
+CUST0389,Female,0,Yes,No,21,Yes,No,DSL,No internet service,Yes,No internet service,No internet service,No,Yes,One year,No,Credit card (automatic),81.53,1674.22,No
+CUST0390,Male,1,Yes,Yes,49,Yes,Yes,Fiber optic,No,No internet service,No internet service,No,Yes,No internet service,One year,No,Electronic check,27.69,1364.27,No
+CUST0391,Female,0,Yes,No,18,Yes,Yes,Fiber optic,No internet service,Yes,No internet service,Yes,No internet service,Yes,Month-to-month,Yes,Credit card (automatic),77.74,1287.79,Yes
+CUST0392,Male,0,Yes,No,38,Yes,No,Fiber optic,No internet service,No internet service,No internet service,No internet service,No internet service,Yes,Month-to-month,No,Bank transfer (automatic),32.59,1307.46,Yes
+CUST0393,Male,0,No,Yes,58,Yes,Yes,DSL,No internet service,No internet service,No internet service,No,No internet service,No internet service,Month-to-month,No,Mailed check,101.87,5777.93,No
+CUST0394,Female,0,No,Yes,13,Yes,Yes,DSL,No,No internet service,No internet service,No internet service,No internet service,No,Month-to-month,No,Electronic check,113.96,1396.18,Yes
+CUST0395,Female,0,Yes,No,24,Yes,No,Fiber optic,No,No internet service,No internet service,No,Yes,Yes,Two year,Yes,Credit card (automatic),37.3,886.31,No
+CUST0396,Female,1,No,Yes,58,No,No phone service,Fiber optic,No internet service,Yes,No internet service,No internet service,No,No,Two year,Yes,Bank transfer (automatic),66.27,3835.16,No
+CUST0397,Male,0,No,No,33,Yes,No,No,Yes,Yes,No internet service,Yes,No internet service,No internet service,Month-to-month,Yes,Mailed check,30.2,1018.51,No
+CUST0398,Male,0,No,No,70,No,No phone service,No,No internet service,Yes,Yes,No,No,Yes,Month-to-month,Yes,Mailed check,53.91,3788.53,No
+CUST0399,Male,0,No,No,0,Yes,Yes,No,No,No internet service,No,No internet service,No internet service,Yes,One year,Yes,Credit card (automatic),26.51,0.0,No
+CUST0400,Male,0,Yes,No,52,Yes,No,No,No internet service,No internet service,No internet service,No,No internet service,No internet service,Month-to-month,No,Credit card (automatic),46.45,2558.98,No
+CUST0401,Female,0,No,No,59,Yes,No,No,Yes,Yes,Yes,No,Yes,No internet service,Two year,No,Credit card (automatic),119.02,6973.32,No
+CUST0402,Female,1,No,Yes,67,Yes,No,Fiber optic,Yes,Yes,Yes,No internet service,No internet service,No internet service,Two year,No,Bank transfer (automatic),24.46,1527.9,No
+CUST0403,Male,0,No,No,11,Yes,Yes,DSL,No internet service,Yes,No internet service,No internet service,No internet service,No,Month-to-month,Yes,Credit card (automatic),105.9,1215.75,No
+CUST0404,Female,0,Yes,No,71,Yes,Yes,DSL,No internet service,No internet service,No,No internet service,No internet service,Yes,Month-to-month,Yes,Electronic check,27.75,2020.74,No
+CUST0405,Male,1,Yes,Yes,28,Yes,No,Fiber optic,No internet service,No internet service,Yes,No internet service,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),72.9,2090.01,No
+CUST0406,Female,0,Yes,Yes,25,Yes,Yes,DSL,No internet service,No internet service,No,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,65.21,1611.19,No
+CUST0407,Male,1,Yes,No,25,Yes,No,DSL,No,No internet service,No,No internet service,No,Yes,Month-to-month,Yes,Bank transfer (automatic),113.16,2788.49,No
+CUST0408,Male,0,Yes,Yes,46,Yes,Yes,No,Yes,Yes,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),39.9,1846.07,No
+CUST0409,Female,0,Yes,No,48,Yes,No,DSL,Yes,No internet service,No internet service,Yes,Yes,Yes,Month-to-month,Yes,Credit card (automatic),37.97,1691.51,No
+CUST0410,Male,0,No,No,34,Yes,No,No,No internet service,No internet service,No internet service,Yes,No internet service,No internet service,Month-to-month,Yes,Mailed check,94.87,3121.82,No
+CUST0411,Male,0,Yes,No,5,Yes,No,Fiber optic,Yes,Yes,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),92.57,498.98,No
+CUST0412,Male,1,No,No,72,Yes,No,Fiber optic,No internet service,No internet service,No internet service,No internet service,No internet service,No,One year,Yes,Credit card (automatic),89.92,6642.25,No
+CUST0413,Male,0,Yes,No,16,Yes,Yes,Fiber optic,Yes,Yes,Yes,No,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),22.61,357.07,No
+CUST0414,Male,0,No,No,6,Yes,No,DSL,Yes,No internet service,No internet service,Yes,Yes,No internet service,Two year,No,Credit card (automatic),46.0,263.74,No
+CUST0415,Male,0,Yes,Yes,43,Yes,Yes,Fiber optic,Yes,No internet service,Yes,Yes,No internet service,Yes,Month-to-month,Yes,Electronic check,103.99,4647.01,No
+CUST0416,Female,0,No,No,30,Yes,No,DSL,Yes,No internet service,Yes,No internet service,No,No,Month-to-month,Yes,Electronic check,80.09,2310.55,No
+CUST0417,Female,0,Yes,No,44,Yes,No,No,Yes,No internet service,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),80.22,3339.0,No
+CUST0418,Male,1,Yes,No,63,Yes,No,DSL,No internet service,Yes,No internet service,Yes,Yes,Yes,One year,No,Credit card (automatic),49.59,2951.47,No
+CUST0419,Male,0,Yes,No,7,Yes,No,DSL,No,No internet service,Yes,No internet service,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),46.02,333.96,No
+CUST0420,Female,0,No,No,20,Yes,No,Fiber optic,No internet service,No internet service,No internet service,No internet service,Yes,Yes,Month-to-month,No,Bank transfer (automatic),114.66,2345.6,No
+CUST0421,Female,0,Yes,No,37,Yes,Yes,Fiber optic,No internet service,No internet service,No,No internet service,No internet service,No internet service,Month-to-month,Yes,Mailed check,92.78,3196.57,No
+CUST0422,Female,0,No,No,57,Yes,No,Fiber optic,No internet service,No internet service,Yes,Yes,No internet service,No,Two year,No,Mailed check,32.69,1748.56,No
+CUST0423,Female,1,No,No,43,Yes,No,Fiber optic,No internet service,Yes,Yes,No internet service,Yes,No internet service,Month-to-month,No,Credit card (automatic),113.77,4996.88,No
+CUST0424,Female,0,Yes,No,27,Yes,No,DSL,No,No internet service,Yes,No internet service,No,No,Month-to-month,Yes,Electronic check,78.24,2136.52,Yes
+CUST0425,Male,0,Yes,No,44,Yes,No,Fiber optic,Yes,No internet service,No internet service,No internet service,No internet service,Yes,Two year,No,Bank transfer (automatic),53.34,2416.81,No
+CUST0426,Male,0,Yes,No,71,Yes,Yes,DSL,Yes,Yes,No,Yes,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),59.71,4021.02,No
+CUST0427,Female,1,Yes,Yes,35,Yes,Yes,DSL,No internet service,No,No internet service,No internet service,Yes,Yes,Month-to-month,No,Credit card (automatic),92.54,3356.32,No
+CUST0428,Female,0,Yes,Yes,64,Yes,Yes,DSL,No internet service,No internet service,Yes,No internet service,No,Yes,Two year,Yes,Electronic check,57.63,3945.67,No
+CUST0429,Male,0,Yes,No,56,Yes,Yes,DSL,Yes,No internet service,No internet service,Yes,Yes,No,Month-to-month,Yes,Bank transfer (automatic),77.87,4431.22,No
+CUST0430,Female,0,No,No,21,No,No phone service,DSL,No,No internet service,No internet service,No,No internet service,No internet service,Month-to-month,No,Electronic check,91.05,1819.09,No
+CUST0431,Male,0,Yes,No,18,Yes,No,Fiber optic,No internet service,No,No internet service,No internet service,No internet service,No,Month-to-month,No,Electronic check,39.54,732.17,Yes
+CUST0432,Female,0,Yes,No,56,No,No phone service,DSL,No internet service,No internet service,Yes,No internet service,Yes,Yes,Month-to-month,Yes,Mailed check,114.42,6246.65,No
+CUST0433,Female,0,No,Yes,15,Yes,No,DSL,No internet service,Yes,No internet service,Yes,No internet service,Yes,Two year,No,Electronic check,55.62,774.14,No
+CUST0434,Male,0,No,Yes,24,Yes,No,Fiber optic,No internet service,No internet service,No internet service,No,No internet service,Yes,One year,Yes,Credit card (automatic),61.94,1439.55,No
+CUST0435,Male,0,Yes,Yes,17,Yes,No,DSL,No internet service,No,No,Yes,No internet service,Yes,One year,Yes,Credit card (automatic),89.85,1626.57,No
+CUST0436,Male,0,Yes,No,44,Yes,No,Fiber optic,No internet service,No internet service,Yes,No internet service,Yes,No internet service,Month-to-month,No,Electronic check,80.88,3508.12,No
+CUST0437,Female,0,Yes,Yes,21,Yes,No,No,Yes,No internet service,Yes,No internet service,Yes,Yes,One year,Yes,Credit card (automatic),64.01,1422.64,No
+CUST0438,Female,1,No,No,48,Yes,Yes,Fiber optic,Yes,No internet service,Yes,Yes,No,Yes,One year,Yes,Mailed check,84.97,4084.21,No
+CUST0439,Male,0,No,No,68,Yes,No,No,No internet service,No internet service,No,Yes,Yes,No internet service,Month-to-month,No,Bank transfer (automatic),110.28,7519.41,No
+CUST0440,Male,0,Yes,No,60,No,No phone service,DSL,No internet service,No,No,Yes,No,No internet service,Two year,Yes,Credit card (automatic),100.03,5526.67,No
+CUST0441,Female,0,Yes,Yes,69,Yes,Yes,DSL,No,No internet service,Yes,No,Yes,Yes,One year,Yes,Bank transfer (automatic),102.43,7222.71,No
+CUST0442,Male,1,Yes,Yes,1,Yes,No,Fiber optic,No internet service,No internet service,No internet service,No internet service,Yes,No,One year,Yes,Electronic check,45.84,42.96,Yes
+CUST0443,Male,0,No,Yes,33,Yes,No,Fiber optic,Yes,Yes,Yes,No internet service,No internet service,Yes,Month-to-month,No,Electronic check,61.94,2037.07,No
+CUST0444,Male,0,Yes,Yes,16,Yes,No,No,No internet service,No internet service,No,Yes,Yes,No internet service,Month-to-month,Yes,Mailed check,75.38,1159.83,No
+CUST0445,Female,1,Yes,Yes,67,Yes,No,DSL,Yes,No internet service,No internet service,Yes,No internet service,Yes,One year,Yes,Credit card (automatic),24.42,1607.97,No
+CUST0446,Female,0,Yes,No,51,Yes,Yes,Fiber optic,No internet service,No internet service,Yes,Yes,Yes,Yes,One year,No,Bank transfer (automatic),96.98,4975.32,No
+CUST0447,Male,0,Yes,No,23,Yes,No,Fiber optic,No internet service,No internet service,Yes,No internet service,No internet service,No,Month-to-month,Yes,Mailed check,52.35,1110.51,Yes
+CUST0448,Female,0,No,No,41,Yes,No,DSL,Yes,No,Yes,No internet service,No,Yes,Month-to-month,Yes,Electronic check,48.26,1910.46,No
+CUST0449,Female,0,Yes,No,44,Yes,No,DSL,Yes,No internet service,Yes,No internet service,No internet service,Yes,Two year,No,Credit card (automatic),45.93,2179.23,No
+CUST0450,Male,0,Yes,Yes,36,Yes,No,No,No internet service,Yes,No,Yes,No internet service,Yes,Month-to-month,No,Electronic check,48.34,1617.0,No
+CUST0451,Female,0,No,No,34,Yes,No,DSL,Yes,No,Yes,No internet service,No,No internet service,Month-to-month,Yes,Bank transfer (automatic),53.8,1776.34,No
+CUST0452,Female,0,No,No,4,No,No phone service,Fiber optic,Yes,No,Yes,No,No internet service,No internet service,One year,No,Bank transfer (automatic),80.48,312.72,Yes
+CUST0453,Male,0,Yes,No,33,Yes,No,Fiber optic,No internet service,Yes,No internet service,No internet service,Yes,No internet service,Month-to-month,No,Electronic check,78.36,2535.98,No
+CUST0454,Male,1,Yes,No,25,Yes,No,Fiber optic,No,Yes,No internet service,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,45.57,1172.93,Yes
+CUST0455,Female,0,No,No,59,Yes,No,Fiber optic,No,No internet service,Yes,No,Yes,No,Month-to-month,No,Mailed check,40.64,2300.98,No
+CUST0456,Female,0,Yes,Yes,63,Yes,No,No,Yes,No,Yes,No internet service,No,No internet service,Two year,No,Electronic check,102.64,6425.21,No
+CUST0457,Male,0,No,Yes,54,Yes,No,DSL,No internet service,No,No,Yes,Yes,No internet service,Month-to-month,No,Bank transfer (automatic),29.27,1617.21,No
+CUST0458,Female,0,No,No,2,Yes,No,DSL,Yes,Yes,No internet service,No internet service,No internet service,No internet service,One year,Yes,Credit card (automatic),71.28,138.51,No
+CUST0459,Female,0,No,No,61,Yes,Yes,Fiber optic,Yes,No internet service,No internet service,Yes,No,No internet service,Two year,No,Electronic check,72.06,4711.28,No
+CUST0460,Male,0,Yes,No,28,Yes,No,Fiber optic,Yes,No,Yes,No,No internet service,No,One year,No,Bank transfer (automatic),77.41,2333.83,No
+CUST0461,Female,1,No,No,30,No,No phone service,DSL,Yes,No,Yes,Yes,No,Yes,Month-to-month,Yes,Electronic check,108.57,3058.9,No
+CUST0462,Male,0,No,No,68,Yes,Yes,DSL,Yes,No internet service,No,Yes,Yes,No,Month-to-month,No,Electronic check,82.39,5462.52,No
+CUST0463,Female,0,Yes,Yes,63,Yes,Yes,DSL,Yes,Yes,No internet service,Yes,Yes,Yes,Month-to-month,No,Credit card (automatic),117.36,7048.21,No
+CUST0464,Male,1,No,No,3,Yes,No,DSL,Yes,No internet service,No internet service,Yes,No internet service,No,One year,No,Credit card (automatic),107.14,305.31,No
+CUST0465,Male,0,No,No,26,No,No phone service,DSL,No,Yes,Yes,No internet service,No internet service,Yes,Two year,No,Credit card (automatic),41.47,1076.66,No
+CUST0466,Female,0,No,No,54,Yes,Yes,No,No internet service,No,No internet service,No,Yes,Yes,One year,Yes,Electronic check,44.12,2406.81,No
+CUST0467,Male,0,Yes,No,39,Yes,Yes,DSL,Yes,Yes,Yes,Yes,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),54.48,2099.45,No
+CUST0468,Female,0,Yes,Yes,18,No,No phone service,No,Yes,No internet service,No internet service,No internet service,No,No internet service,Month-to-month,Yes,Mailed check,59.15,1025.95,No
+CUST0469,Male,0,No,No,38,No,No phone service,No,No internet service,Yes,No internet service,No internet service,Yes,No internet service,Two year,Yes,Credit card (automatic),75.3,2760.05,No
+CUST0470,Female,1,Yes,Yes,63,Yes,Yes,DSL,No internet service,No internet service,No,Yes,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),43.25,2939.3,No
+CUST0471,Female,0,No,No,16,Yes,No,Fiber optic,No internet service,No,Yes,No,Yes,No internet service,Two year,No,Credit card (automatic),42.23,721.48,No
+CUST0472,Female,0,No,Yes,54,Yes,No,Fiber optic,Yes,No internet service,No internet service,No internet service,Yes,No internet service,Month-to-month,No,Electronic check,58.14,2926.52,No
+CUST0473,Male,0,No,Yes,53,Yes,No,Fiber optic,No,Yes,No,No internet service,No internet service,No internet service,One year,Yes,Mailed check,87.2,4737.36,No
+CUST0474,Male,1,Yes,No,64,Yes,Yes,DSL,Yes,Yes,No internet service,No,Yes,No internet service,Two year,No,Credit card (automatic),88.81,5644.62,No
+CUST0475,Female,0,No,No,21,Yes,No,DSL,Yes,No,No,No internet service,No internet service,No,Month-to-month,Yes,Mailed check,117.61,2544.42,Yes
+CUST0476,Female,0,Yes,No,15,Yes,No,DSL,No,No internet service,No internet service,Yes,No internet service,No,Month-to-month,Yes,Bank transfer (automatic),40.24,612.96,Yes
+CUST0477,Female,0,No,No,39,Yes,No,Fiber optic,No internet service,No,Yes,No,No internet service,No internet service,Two year,Yes,Mailed check,59.29,2456.32,No
+CUST0478,Male,0,Yes,No,38,Yes,No,No,No,No internet service,Yes,No internet service,No internet service,No internet service,Month-to-month,Yes,Credit card (automatic),116.47,4119.23,No
+CUST0479,Female,0,Yes,No,29,Yes,Yes,Fiber optic,No internet service,No internet service,Yes,No internet service,No internet service,No,Month-to-month,Yes,Electronic check,89.0,2518.89,No
+CUST0480,Male,0,No,No,56,Yes,No,Fiber optic,Yes,No internet service,Yes,No internet service,No,No,Month-to-month,No,Credit card (automatic),79.23,4781.53,Yes
+CUST0481,Male,0,No,No,58,Yes,No,No,No,Yes,Yes,Yes,No internet service,No,Month-to-month,No,Mailed check,73.96,4071.62,No
+CUST0482,Female,0,No,Yes,17,Yes,No,Fiber optic,No internet service,No internet service,No internet service,Yes,No internet service,No,One year,Yes,Mailed check,27.55,440.42,No
+CUST0483,Male,0,Yes,No,58,Yes,No,DSL,No internet service,No internet service,Yes,Yes,No internet service,No internet service,Month-to-month,Yes,Bank transfer (automatic),109.34,6574.05,No
+CUST0484,Female,0,No,Yes,16,No,No phone service,No,Yes,No internet service,Yes,Yes,Yes,No internet service,Month-to-month,Yes,Electronic check,82.55,1379.43,No
+CUST0485,Male,0,No,No,29,Yes,No,Fiber optic,No internet service,No internet service,Yes,Yes,No internet service,No,Two year,No,Credit card (automatic),77.17,2299.62,No
+CUST0486,Male,0,No,Yes,1,Yes,No,DSL,Yes,No internet service,Yes,No internet service,No internet service,No,Month-to-month,No,Credit card (automatic),73.95,77.22,No
+CUST0487,Male,0,No,No,24,Yes,Yes,Fiber optic,Yes,No internet service,No internet service,No internet service,No,No,Month-to-month,Yes,Credit card (automatic),59.19,1464.59,Yes
+CUST0488,Female,0,Yes,No,69,Yes,No,No,No internet service,No internet service,No internet service,No internet service,No internet service,Yes,One year,Yes,Credit card (automatic),45.47,2954.59,No
+CUST0489,Female,0,Yes,No,32,Yes,No,DSL,Yes,Yes,Yes,No,No,No internet service,Two year,Yes,Bank transfer (automatic),95.53,3109.89,No
+CUST0490,Female,0,No,No,51,Yes,Yes,Fiber optic,No,No internet service,No internet service,Yes,Yes,No internet service,One year,No,Mailed check,70.96,3779.28,No
+CUST0491,Female,0,No,Yes,7,Yes,No,DSL,No,No,No internet service,No internet service,No internet service,No internet service,Two year,Yes,Credit card (automatic),23.39,173.31,No
+CUST0492,Female,0,Yes,No,46,Yes,Yes,DSL,Yes,No internet service,No internet service,Yes,No,Yes,Month-to-month,Yes,Electronic check,59.91,2643.97,No
+CUST0493,Female,1,Yes,No,27,Yes,No,DSL,Yes,No internet service,No,No internet service,Yes,No internet service,Month-to-month,Yes,Credit card (automatic),112.86,2865.57,No
+CUST0494,Female,0,No,No,54,Yes,Yes,Fiber optic,No,Yes,Yes,Yes,Yes,No internet service,Two year,Yes,Mailed check,57.39,3238.44,No
+CUST0495,Male,0,No,No,67,Yes,No,No,No internet service,Yes,No,No internet service,Yes,Yes,Two year,Yes,Bank transfer (automatic),61.32,3948.41,No
+CUST0496,Male,0,Yes,No,38,Yes,Yes,DSL,No internet service,Yes,No internet service,No internet service,No internet service,No internet service,One year,Yes,Mailed check,82.4,2896.7,No
+CUST0497,Male,0,No,No,7,Yes,No,DSL,No,No,No internet service,No internet service,No internet service,No internet service,Month-to-month,No,Mailed check,100.17,737.68,No
+CUST0498,Male,0,No,No,34,Yes,No,DSL,Yes,Yes,No,No internet service,No internet service,No internet service,Month-to-month,Yes,Electronic check,86.85,2955.73,No
+CUST0499,Female,0,Yes,No,8,Yes,Yes,DSL,No internet service,No internet service,Yes,No internet service,Yes,Yes,Month-to-month,Yes,Mailed check,105.01,816.78,No
+CUST0500,Male,1,Yes,No,32,Yes,No,Fiber optic,Yes,No internet service,No internet service,Yes,No internet service,Yes,Two year,Yes,Mailed check,31.4,926.25,No
